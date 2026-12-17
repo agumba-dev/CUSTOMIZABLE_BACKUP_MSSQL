@@ -1,0 +1,3 @@
+# Repository-wide Copilot instructions
+
+Follow AGENTS.md and repository-specific approved rules. Apply the shared engineering standard to all tasks. Confirm exact approved base and scope; never assume the default branch is current. Use synthetic data only, no production access, secrets or identifiable records. Stop if sensitive material is suspected. Preserve site/tenant rights, existing contracts and tests. Select an approved specialist in .github/agents; do not automatically dispatch cloud agents. Report actual validation, blockers and independent review. Owner approves merges and deployments separately.
